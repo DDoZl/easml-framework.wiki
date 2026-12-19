@@ -1,21 +1,27 @@
-# Bienvenidos a la Wiki de E.A.S.M.L
+# EASML — Laboratorio Educativo de Malware
 
-**Educational Advanced Simulation Malware Laboratory (E.A.S.M.L)** es un framework académico interactivo diseñado para estudiar el comportamiento de amenazas informáticas y sus mecanismos de mitigación en un entorno controlado y seguro.
+**Educational Advanced Simulation Malware Laboratory (E.A.S.M.L)** es un
+framework académico interactivo para estudiar el comportamiento de amenazas
+informáticas y sus mecanismos de mitigación, en un entorno 100% simulado y
+confinado a `directorio_pruebas/`.
 
-Esta documentación técnica está destinada a estudiantes, profesores e investigadores que deseen comprender no solo el código de un ataque, sino su impacto en la gobernanza corporativa y el cumplimiento normativo.
+| Guía | Descripción |
+|---|---|
+| [Instalación](Instalacion) | Entorno en 3 pasos o binario portable. |
+| [Interfaz Tkinter](Interfaz) | Panel, consola en tiempo real y juego de desafíos. |
+| [Gobernanza CIA/CIS](Gobernanza) | Qué pilar rompe cada amenaza y qué control la mitiga. |
+| [Descargas](Descargas) | Ejecutables sin instalar Python. |
+| [Nuevo módulo](Nuevo-Modulo) | Cómo extender el laboratorio con otra amenaza. |
 
----
+## Módulos
 
-## 🗺️ Mapa de Navegación de la Wiki
+Cada módulo es autocontenido (simulación + defensa + README teórico):
 
-Utiliza el menú lateral o los siguientes enlaces para explorar la documentación detallada de cada sección:
-
-*   [🚀 Guía de Instalación y Despliegue](./Guia-de-Instalacion-y-Despliegue): Configuración del entorno seguro (`.venv`) y carga de dependencias bajo entornos corporativos (Windows Enterprise / Linux).
-*   [🎨 Manual de la Interfaz Visual (TUI)](./Manual-de-la-Interfaz-Visual-(TUI)): Guía para navegar por el panel interactivo construido con `Textual` y entender la gestión asíncrona de subprocesos.
-*   [🛡️ Marco de Gobernanza (CIA & CIS)](./Marco-de-Gobernanza-(CIA-&-CIS)): Análisis profundo de cómo las 14 amenazas impactan en la Tríada CIA y cómo los 18 Controles CIS estructuran la defensa.
-
----
-
-## 🚫 Descargo de Responsabilidad (Disclaimer)
-
-> ⚠️ **IMPORTANTE:** Este repositorio tiene un propósito estrictamente educativo, académico y de investigación. Todas las emulaciones de malware se ejecutan confinadas en un sistema de archivos simulado (`./directorio_pruebas/`) creado dinámicamente. Ninguno de los módulos posee capacidades de propagación real ni alteración destructiva del sistema operativo anfitrión. El autor no se hace responsable del uso indebido de estos conceptos fuera del entorno de pruebas controlado del aula.
+- [ransomware](https://github.com/DDoZl/easml-framework/blob/main/modulos/ransomware/README.md) · [wiper](https://github.com/DDoZl/easml-framework/blob/main/modulos/wiper/README.md) ·
+  [keylogger](https://github.com/DDoZl/easml-framework/blob/main/modulos/keylogger/README.md) · [worm](https://github.com/DDoZl/easml-framework/blob/main/modulos/worm/README.md) ·
+  [trojan](https://github.com/DDoZl/easml-framework/blob/main/modulos/trojan/README.md) · [backdoor](https://github.com/DDoZl/easml-framework/blob/main/modulos/backdoor/README.md) ·
+  [rootkit](https://github.com/DDoZl/easml-framework/blob/main/modulos/rootkit/README.md)
+- [botnet](https://github.com/DDoZl/easml-framework/blob/main/modulos/botnet/README.md) · [steganography](https://github.com/DDoZl/easml-framework/blob/main/modulos/steganography/README.md) ·
+  [fileless](https://github.com/DDoZl/easml-framework/blob/main/modulos/fileless/README.md) · [logic_bomb](https://github.com/DDoZl/easml-framework/blob/main/modulos/logic_bomb/README.md) ·
+  [cryptominer](https://github.com/DDoZl/easml-framework/blob/main/modulos/cryptominer/README.md) · [supply_chain](https://github.com/DDoZl/easml-framework/blob/main/modulos/supply_chain/README.md) ·
+  [dns_tunneling](https://github.com/DDoZl/easml-framework/blob/main/modulos/dns_tunneling/README.md)
