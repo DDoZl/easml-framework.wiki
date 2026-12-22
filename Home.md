@@ -10,6 +10,7 @@ confinado a `directorio_pruebas/`.
 | [Instalación](Instalacion) | Entorno en 3 pasos o binario portable. |
 | [Interfaz Tkinter](Interfaz) | Panel, consola en tiempo real y juego de desafíos. |
 | [Gobernanza CIA/CIS](Gobernanza) | Qué pilar rompe cada amenaza y qué control la mitiga. |
+| [Troyano (ZEUS)](Trojan) | Guía exhaustiva del módulo 05 (Integridad · CIS 7). |
 | [Descargas](Descargas) | Ejecutables sin instalar Python. |
 | [Nuevo módulo](Nuevo-Modulo) | Cómo extender el laboratorio con otra amenaza. |
 
